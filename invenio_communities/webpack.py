@@ -63,7 +63,7 @@ communities = WebpackThemeBundle(
                 "redux": "^5.0.1",
                 "redux-thunk": "^3.1.0",
                 "semantic-ui-css": "^2.5.0",
-                "semantic-ui-react": "^3.0.0-beta.2",
+                "semantic-ui-react": "npm:react-fomantic-ui@^3.0.0",
                 "hugerte": "^1.0.10",
                 "yup": "^0.32.11",
             },
